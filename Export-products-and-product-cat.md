@@ -10,7 +10,7 @@
 2. У товара должны быть проставлены все категории в дереве категорий, от категории верхнего уровня, до нижнего _(товар экспортируется с категорией нижнего уровня)_
 ![корректно указанные категории товара](https://github.com/evgrezanov/bonus-plus-wp/raw/main/screenshots/screenshot-5.png)
 3. В остальных случаях будем категории считаются некорректными и будет применено действие из опции
-![Некорректно указанные категории](https://github.com/evgrezanov/bonus-plus-wp/raw/main/screenshots/scrrnshots-7.png)
+![Некорректно указанные категории](https://github.com/evgrezanov/bonus-plus-wp/raw/main/screenshots/scrrnshots-6.png)
 
 
 
